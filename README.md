@@ -1,149 +1,195 @@
 <div align="center">
-  <img src="assets/Bottom_up.svg" alt="Header Top" width="100%" />
 
-  # Nibir Mahmud
-  **Software Enthusiast | Game Dev | Tech Enthusiast**
+<img src="assets/chocolate-header.svg" width="100%" alt="Nibir Mahmud — Software developer and product builder" />
 
-  [![Email](https://img.shields.io/badge/Email-black?style=flat-square&logo=gmail)](mailto:nibirbbkr@gmail.com) 
-  [![Facebook](https://img.shields.io/badge/Facebook-black?style=flat-square&logo=facebook)](https://www.facebook.com/devnibir)
-  [![Github](https://img.shields.io/badge/GitHub-black?style=flat-square&logo=github)](https://github.com/mahmudnibir)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-black?style=flat-square&logo=vercel)](nibirmahmud.me)
+<br/>
 
-  ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=mahmudnibir.mahmudnibir)
+[**PORTFOLIO**](https://nibirmahmud.me) &nbsp;·&nbsp; [**GITHUB**](https://github.com/mahmudnibir) &nbsp;·&nbsp; [**EMAIL**](mailto:nibirbbkr@gmail.com) &nbsp;·&nbsp; [**FACEBOOK**](https://www.facebook.com/devnibir)
+
+<img src="https://komarev.com/ghpvc/?username=mahmudnibir&style=flat-square&color=754832&label=PROFILE+VIEWS" alt="Profile views" />
+
 </div>
 
 ---
 
-## ⚡ About Me
+<table>
+<tr>
+<td width="58%" valign="top">
 
-I’m Nibir, programming enthusiast from Bangladesh. I build things for the WEB!
+### A little about me
 
-I build software products, developer tools, and game projects.
+I'm Nibir — a software developer and Computer Science student from Bangladesh.
 
-- Build full-stack applications and internal tools.
-- Develop browser extensions and automation workflows.
-- Create game systems and interactive experiences.
+I enjoy turning ideas into useful digital products. My work moves between web applications, browser extensions, automation, AI-powered tools, and games.
 
----
+I care about the complete process: understanding a problem, designing a solution, building it, and getting it into people's hands.
 
-## Some of my Works
+**Current focus:** building products, sharpening my engineering fundamentals, and exploring better ways to create software.
+
+</td>
+<td width="42%" valign="top">
+
+### At a glance
+
+| | |
+|:--|:--|
+| **Based in** | Bangladesh |
+| **Field** | Computer Science & Engineering |
+| **Building** | Web products & tools |
+| **Interests** | Product engineering, automation, games |
+| **Approach** | Learn → Build → Iterate |
+
+</td>
+</tr>
+</table>
+
+## Selected work
+
+A few things I've built, explored, or shipped. Each project taught me something different.
 
 <table>
-  <tr>
-    <td valign="top" width="50%">
-      <b><a href="https://github.com/mahmudnibir/2048">2048</a></b><br/>
-      <sub>A modern responsive web-based version of the classic 2048 puzzle.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/HTML-e34c26?style=flat-square" />
-      <img src="https://img.shields.io/github/stars/mahmudnibir/2048?style=flat-square&labelColor=black&color=black&logo=star&logoColor=white" />
-    </td>
-    <td valign="top" width="50%">
-      <b><a href="https://github.com/mahmudnibir/CleanUpFollowing">CleanUpFollowing</a></b><br/>
-      <sub>Automated GitHub unfollow script to manage your following list.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/Python-3572A5?style=flat-square" />
-      <img src="https://img.shields.io/github/stars/mahmudnibir/CleanUpFollowing?style=flat-square&labelColor=black&color=black&logo=star&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%">
-      <b><a href="https://github.com/mahmudnibir/shooting-game-2.0">shooting-game-2.0</a></b><br/>
-      <sub>Dynamic shooting game — grenades, ammo, health system, multiple levels.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/Python-3572A5?style=flat-square" />
-      <img src="https://img.shields.io/github/stars/mahmudnibir/shooting-game-2.0?style=flat-square&labelColor=black&color=black&logo=star&logoColor=white" />
-    </td>
-    <td valign="top" width="50%">
-      <b><a href="https://github.com/mahmudnibir/Scream-game">Scream-game</a></b><br/>
-      <sub>Voice-based game — the more you scream, the higher your score.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/Python-3572A5?style=flat-square" />
-      <img src="https://img.shields.io/github/stars/mahmudnibir/Scream-game?style=flat-square&labelColor=black&color=black&logo=star&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%">
-      <b><a href="https://github.com/mahmudnibir/HiddenMessage">HiddenMessage</a></b><br/>
-      <sub>LSB steganography + AES encryption to hide secret text inside images.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/Python-3572A5?style=flat-square" />
-      <img src="https://img.shields.io/github/stars/mahmudnibir/HiddenMessage?style=flat-square&labelColor=black&color=black&logo=star&logoColor=white" />
-    </td>
-    <td valign="top" width="50%">
-      <b><a href="https://github.com/mahmudnibir/Forscape-Game">Forscape-Game</a></b><br/>
-      <sub>2D platformer with Pygame — double jump, collectible gems, smooth animations.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/Python-3572A5?style=flat-square" />
-      <img src="https://img.shields.io/github/stars/mahmudnibir/Forscape-Game?style=flat-square&labelColor=black&color=black&logo=star&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%">
-      <b><a href="https://github.com/mahmudnibir/Square-race-Game">Square-race-Game</a></b><br/>
-      <sub>Python-based square racing simulation with competitive gameplay.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/Python-3572A5?style=flat-square" />
-      <img src="https://img.shields.io/github/stars/mahmudnibir/Square-race-Game?style=flat-square&labelColor=black&color=black&logo=star&logoColor=white" />
-    </td>
-    <td valign="top" width="50%">
-      <b><a href="https://github.com/mahmudnibir/AutoCommitter">AutoCommitter</a></b><br/>
-      <sub>Automates Git commits with custom timestamps using Moment.js + Simple-Git.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/JavaScript-f1e05a?style=flat-square" />
-      <img src="https://img.shields.io/github/stars/mahmudnibir/AutoCommitter?style=flat-square&labelColor=black&color=black&logo=star&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%">
-      <b><a href="https://github.com/mahmudnibir/My-Porfolio">My-Porfolio</a></b><br/>
-      <sub>Personal portfolio website with custom design — nibirmahmud.me.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/HTML-e34c26?style=flat-square" />
-      <img src="https://img.shields.io/github/stars/mahmudnibir/My-Porfolio?style=flat-square&labelColor=black&color=black&logo=star&logoColor=white" />
-    </td>
-    <td valign="top" width="50%">
-      <b><a href="https://github.com/mahmudnibir/Ghost-Proxy">Ghost-Proxy</a></b><br/>
-      <sub>Voice-controlled GoLogin proxy automation using PyAutoGUI.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/Python-3572A5?style=flat-square" />
-      <img src="https://img.shields.io/github/stars/mahmudnibir/Ghost-Proxy?style=flat-square&labelColor=black&color=black&logo=star&logoColor=white" />
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/mahmudnibir/Cognify">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahmudnibir&repo=Cognify&theme=transparent&hide_border=true&title_color=B98255&text_color=C49A78&icon_color=B98255" width="100%" alt="Cognify repository card" />
+</a>
+
+**Cognify** · Browser extension
+
+A YouTube productivity toolkit with playback controls, timestamp bookmarks, screenshot notes, focus tools, and viewing controls.
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/mahmudnibir/SpoonAIRecipeMaker">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahmudnibir&repo=SpoonAIRecipeMaker&theme=transparent&hide_border=true&title_color=B98255&text_color=C49A78&icon_color=B98255" width="100%" alt="SpoonBot AI repository card" />
+</a>
+
+**SpoonBot AI** · AI-powered web app
+
+Generates personalized recipes from ingredients users already have, helping make cooking more flexible and reducing food waste.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/mahmudnibir/HiddenMessage">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahmudnibir&repo=HiddenMessage&theme=transparent&hide_border=true&title_color=B98255&text_color=C49A78&icon_color=B98255" width="100%" alt="HiddenMessage repository card" />
+</a>
+
+**HiddenMessage** · Security experiment
+
+Explores image steganography by combining AES encryption with least-significant-bit image embedding.
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/mahmudnibir/2048">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahmudnibir&repo=2048&theme=transparent&hide_border=true&title_color=B98255&text_color=C49A78&icon_color=B98255" width="100%" alt="2048 repository card" />
+</a>
+
+**2048** · Web game
+
+A responsive implementation of the classic number-merging puzzle, with keyboard and touch controls.
+
+</td>
+</tr>
 </table>
 
 <div align="center">
-  <a href="https://github.com/mahmudnibir?tab=repositories" target="_blank">
-    <img src="https://img.shields.io/badge/Explore_All_Projects-black?style=flat-square&logo=github" alt="Explore all projects" />
-  </a>
+
+[**Explore all repositories →**](https://github.com/mahmudnibir?tab=repositories) &nbsp;·&nbsp; [**Visit my portfolio →**](https://nibirmahmud.me)
+
 </div>
 
----
+## The toolbox
 
-## 🛠️ Tech Stack & Expertise
+I choose tools based on the problem rather than trying to force every project into one stack.
 
-### Programming Languages
-![Python](https://img.shields.io/badge/Python-black?style=flat-square&logo=python) 
-![C++](https://img.shields.io/badge/C++-black?style=flat-square&logo=c%2B%2B) 
-![C](https://img.shields.io/badge/C-black?style=flat-square&logo=c) 
-![JavaScript](https://img.shields.io/badge/JavaScript-black?style=flat-square&logo=javascript)
-![TypeScript](https://img.shields.io/badge/TypeScript-black?style=flat-square&logo=typescript)
-![Java](https://img.shields.io/badge/Java-black?style=flat-square&logo=openjdk)
-![Go](https://img.shields.io/badge/Go-black?style=flat-square&logo=go)
-![PHP](https://img.shields.io/badge/PHP-black?style=flat-square&logo=php)
-![SQL](https://img.shields.io/badge/SQL-black?style=flat-square&logo=postgresql)
-![Bash](https://img.shields.io/badge/Bash-black?style=flat-square&logo=gnu-bash)
-![HTML5](https://img.shields.io/badge/HTML5-black?style=flat-square&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-black?style=flat-square&logo=css3)
+<details>
+<summary><strong>Languages & fundamentals</strong> · Python, C/C++, JavaScript, TypeScript, Java, Go, SQL</summary>
+<br/>
 
-### Frameworks & Libraries
-![Django](https://img.shields.io/badge/Django-black?style=flat-square&logo=django)
-![PyQt](https://img.shields.io/badge/PyQt-black?style=flat-square&logo=qt)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-black?style=flat-square&logo=tensorflow)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-black?style=flat-square&logo=scikit-learn)
+![Python](https://img.shields.io/badge/Python-493024?style=flat-square&logo=python&logoColor=E8CBA8)
+![C](https://img.shields.io/badge/C-493024?style=flat-square&logo=c&logoColor=E8CBA8)
+![C++](https://img.shields.io/badge/C%2B%2B-493024?style=flat-square&logo=cplusplus&logoColor=E8CBA8)
+![JavaScript](https://img.shields.io/badge/JavaScript-493024?style=flat-square&logo=javascript&logoColor=E8CBA8)
+![TypeScript](https://img.shields.io/badge/TypeScript-493024?style=flat-square&logo=typescript&logoColor=E8CBA8)
+![Java](https://img.shields.io/badge/Java-493024?style=flat-square&logo=openjdk&logoColor=E8CBA8)
+![Go](https://img.shields.io/badge/Go-493024?style=flat-square&logo=go&logoColor=E8CBA8)
+![SQL](https://img.shields.io/badge/SQL-493024?style=flat-square&logo=postgresql&logoColor=E8CBA8)
 
-### Tools & DevOps
-![Git](https://img.shields.io/badge/Git-black?style=flat-square&logo=git)
-![Docker](https://img.shields.io/badge/Docker-black?style=flat-square&logo=docker)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-black?style=flat-square&logo=postgresql)
-![Bash](https://img.shields.io/badge/Bash-black?style=flat-square&logo=gnu-bash)
+</details>
 
----
+<details>
+<summary><strong>Web, frameworks & platforms</strong> · React, HTML, CSS, Django, Firebase, Vite</summary>
+<br/>
 
-##  Wanna say HELLO?
+![React](https://img.shields.io/badge/React-493024?style=flat-square&logo=react&logoColor=E8CBA8)
+![HTML5](https://img.shields.io/badge/HTML5-493024?style=flat-square&logo=html5&logoColor=E8CBA8)
+![CSS3](https://img.shields.io/badge/CSS3-493024?style=flat-square&logo=css3&logoColor=E8CBA8)
+![Django](https://img.shields.io/badge/Django-493024?style=flat-square&logo=django&logoColor=E8CBA8)
+![Firebase](https://img.shields.io/badge/Firebase-493024?style=flat-square&logo=firebase&logoColor=E8CBA8)
+![Vite](https://img.shields.io/badge/Vite-493024?style=flat-square&logo=vite&logoColor=E8CBA8)
 
-- **Email:** [nibirbbkr@gmail.com](mailto:nibirbbkr@gmail.com)
-- **Facebook:** [Nibir Mahmud](https://www.facebook.com/nibirmahmud17)
+</details>
+
+<details>
+<summary><strong>Tools & workflow</strong> · Git, GitHub, Docker, VS Code, automation</summary>
+<br/>
+
+![Git](https://img.shields.io/badge/Git-493024?style=flat-square&logo=git&logoColor=E8CBA8)
+![GitHub](https://img.shields.io/badge/GitHub-493024?style=flat-square&logo=github&logoColor=E8CBA8)
+![Docker](https://img.shields.io/badge/Docker-493024?style=flat-square&logo=docker&logoColor=E8CBA8)
+![VS Code](https://img.shields.io/badge/VS_Code-493024?style=flat-square&logo=visualstudiocode&logoColor=E8CBA8)
+
+</details>
+
+## GitHub, in motion
 
 <div align="center">
-  <img src="assets/Bottom_down.svg" alt="Header Bottom" width="100%" />
+
+<a href="https://github.com/mahmudnibir">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mahmudnibir&show_icons=true&hide_border=true&bg_color=00000000&title_color=B98255&text_color=C49A78&icon_color=B98255&rank_icon=github" alt="GitHub statistics" />
+</a>
+<a href="https://github.com/mahmudnibir">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahmudnibir&layout=compact&hide_border=true&bg_color=00000000&title_color=B98255&text_color=C49A78" alt="Most used languages" />
+</a>
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/mahmudnibir/mahmudnibir/output/github-contribution-grid-snake.svg" width="100%" alt="Animated contribution graph" />
+
+</div>
+
+## More from the workshop
+
+<details>
+<summary><strong>Open the project archive</strong> — smaller experiments, utilities, and prototypes</summary>
+
+| Project | What it does |
+|:--|:--|
+| [AutoCommitter](https://github.com/mahmudnibir/AutoCommitter) | A Node.js tool for automating Git commit workflows. |
+| [Ghost-Proxy](https://github.com/mahmudnibir/Ghost-Proxy) | Desktop automation experiment for managing browser profiles. |
+| [Scream-game](https://github.com/mahmudnibir/Scream-game) | A voice-controlled game where microphone input drives gameplay. |
+| [Forscape-Game](https://github.com/mahmudnibir/Forscape-Game) | A 2D platformer experiment built with Pygame. |
+| [Square-race-Game](https://github.com/mahmudnibir/Square-race-Game) | A Python racing game prototype. |
+| [YT-Playlist-Downloader](https://github.com/mahmudnibir/YT-Playlist-Downloader) | A playlist downloading and management utility. |
+
+</details>
+
+---
+
+<div align="center">
+
+<img src="assets/chocolate-footer.svg" width="100%" alt="" />
+
+**Have an interesting idea? Let's build something.**
+
+[Portfolio](https://nibirmahmud.me) &nbsp;·&nbsp; [Email](mailto:nibirbbkr@gmail.com) &nbsp;·&nbsp; [GitHub](https://github.com/mahmudnibir)
+
+<sub>Designed in cocoa tones. Built one commit at a time.</sub>
+
 </div>
