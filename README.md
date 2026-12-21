@@ -6,7 +6,7 @@
 
 [**PORTFOLIO**](https://nibirmahmud.me) &nbsp;·&nbsp; [**GITHUB**](https://github.com/mahmudnibir) &nbsp;·&nbsp; [**EMAIL**](mailto:nibirbbkr@gmail.com) &nbsp;·&nbsp; [**FACEBOOK**](https://www.facebook.com/devnibir)
 
-<img src="https://komarev.com/ghpvc/?username=mahmudnibir&style=flat-square&color=754832&label=PROFILE+VIEWS" alt="Profile views" />
+![Visitors](https://visitor-badge.laobi.icu/badge?page_id=mahmudnibir.mahmudnibir)
 
 </div>
 
