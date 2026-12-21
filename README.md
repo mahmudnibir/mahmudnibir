@@ -4,7 +4,7 @@
 
 <br/>
 
-[**PORTFOLIO**](https://nibirmahmud.me) &nbsp;·&nbsp; [**GITHUB**](https://github.com/mahmudnibir) &nbsp;·&nbsp; [**EMAIL**](mailto:nibirbbkr@gmail.com) &nbsp;·&nbsp; [**FACEBOOK**](https://www.facebook.com/devnibir)
+[**PORTFOLIO**](https://nibirsportfolio.vercel.app/) &nbsp;·&nbsp; [**GITHUB**](https://github.com/mahmudnibir) &nbsp;·&nbsp; [**EMAIL**](mailto:nibirbbkr@gmail.com) &nbsp;·&nbsp; [**FACEBOOK**](https://www.facebook.com/devnibir)
 
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=mahmudnibir.mahmudnibir)
 
@@ -101,7 +101,7 @@ A responsive implementation of the classic number-merging puzzle, with keyboard 
 
 <div align="center">
 
-[**Explore all repositories →**](https://github.com/mahmudnibir?tab=repositories) &nbsp;·&nbsp; [**Visit my portfolio →**](https://nibirmahmud.me)
+[**Explore all repositories →**](https://github.com/mahmudnibir?tab=repositories) &nbsp;·&nbsp; [**Visit my portfolio →**](https://nibirsportfolio.vercel.app/)
 
 </div>
 
@@ -189,7 +189,7 @@ I choose tools based on the problem rather than trying to force every project in
 
 **Have an interesting idea? Let's build something.**
 
-[Portfolio](https://nibirmahmud.me) &nbsp;·&nbsp; [Email](mailto:nibirbbkr@gmail.com) &nbsp;·&nbsp; [GitHub](https://github.com/mahmudnibir)
+[Portfolio](https://nibirsportfolio.vercel.app/) &nbsp;·&nbsp; [Email](mailto:nibirbbkr@gmail.com) &nbsp;·&nbsp; [GitHub](https://github.com/mahmudnibir)
 
 <sub>Designed in cocoa tones. Built one commit at a time.</sub>
 
