@@ -16,6 +16,8 @@ jobs:
         uses: Platane/snk@v3
         with:
           github_user_name: mahmudnibir
+          color_snake: "#B98255"
+          color_dots: "#2B1B16,#493024,#754832,#B98255,#E8CBA8"
           outputs: |
             dist/github-contribution-grid-snake.svg
         env:
