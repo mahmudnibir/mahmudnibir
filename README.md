@@ -10,6 +10,50 @@
 
 </div>
 
+
+## Terminal identity
+
+<div align="center">
+
+<table>
+<tr>
+<td>
+
+```bash
+┌──(nibir㉿workstation)-[~]
+└─$ whoami
+
+Nibir Mahmud
+Software developer · CSE student · Product builder
+Bangladesh
+
+┌──(nibir㉿workstation)-[~]
+└─$ cat /etc/identity
+
+> I turn ideas into useful digital products.
+> I build across web, automation, AI, browser tools
+> and games — from first sketch to shipped product.
+
+┌──(nibir㉿workstation)-[~]
+└─$ ls current-focus/
+
+product-engineering/   software-fundamentals/
+creative-experiments/  learning-by-building/
+
+┌──(nibir㉿workstation)-[~]
+└─$ echo $STATUS
+
+OPEN TO IDEAS  •  ALWAYS BUILDING
+```
+
+</td>
+</tr>
+</table>
+
+<sub> [whoami](https://nibirmahmud.me) &nbsp;·&nbsp; [projects](https://github.com/mahmudnibir?tab=repositories) &nbsp;·&nbsp; [contact](mailto:nibirbbkr@gmail.com) </sub>
+
+</div>
+
 ---
 
 <table>
