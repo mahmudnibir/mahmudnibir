@@ -84,13 +84,7 @@ A pixel art RPG that runs in your browser.
 **Jump With Dino**
 The Chrome dino, but it jumps when you jump.
 </td>
-<td width="50%" valign="top">
-<a href="https://tutoranet.vercel.app"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Ftutoranet.vercel.app?w=1200&h=700" width="100%" alt="Tutoranet" /></a>
 
-**Tutoranet**
-Take exams and practice questions online.
-</td>
-</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://inteworld.vercel.app"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Finteworld.vercel.app?w=1200&h=700" width="100%" alt="Interior World" /></a>
