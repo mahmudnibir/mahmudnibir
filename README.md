@@ -1,196 +1,150 @@
 <div align="center">
 
-<img src="assets/chocolate-header.svg" width="100%" alt="Nibir Mahmud — Software developer and product builder" />
+<img src="assets/chocolate-header.svg" width="100%" alt="Nibir Mahmud" />
+
+# Nibir Mahmud
+
+Hey, welcome! I'm Nibir. I like taking things apart to see how they work, and then building my own. My first thing was a tiny jumping-guy game in Python. Later I built SpoonBot AI in a few days, just for fun, put it on Product Hunt, and someone actually bought it. Wild, right? These days I'm deep into backends and databases, and yeah, I'm a CSE student at HSTU too. Have a look around.
+I've also done freelance work for 20+ clients, mostly scraping and productivity tools.
 
 <br/>
 
-[**PORTFOLIO**](https://nibirsportfolio.vercel.app/) &nbsp;·&nbsp; [**GITHUB**](https://github.com/mahmudnibir) &nbsp;·&nbsp; [**EMAIL**](mailto:nibirbbkr@gmail.com) &nbsp;·&nbsp; [**FACEBOOK**](https://www.facebook.com/devnibir)
-
-![Visitors](https://visitor-badge.laobi.icu/badge?page_id=mahmudnibir.mahmudnibir)
+[![Portfolio](https://img.shields.io/badge/Portfolio-493024?style=for-the-badge&logo=vercel&logoColor=E8CBA8)](https://nibirsportfolio.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-493024?style=for-the-badge&logo=gmail&logoColor=E8CBA8)](mailto:nibirbbkr@gmail.com)
+[![Facebook](https://img.shields.io/badge/Facebook-493024?style=for-the-badge&logo=facebook&logoColor=E8CBA8)](https://www.facebook.com/devnibir)
 
 </div>
 
+<br/>
 
----
+## Side projects I built in a few days
 
 <table>
 <tr>
-<td width="58%" valign="top">
+<td width="33%" valign="top">
+<a href="https://spoonbotai.netlify.app"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fspoonbotai.netlify.app?w=1200&h=700" width="100%" alt="SpoonBot AI" /></a>
 
-### A little about me
-
-I'm Nibir — a software developer and Computer Science student from Bangladesh.
-
-I enjoy turning ideas into useful digital products. My work moves between web applications, browser extensions, automation, AI-powered tools, and games.
-
-I care about the complete process: understanding a problem, designing a solution, building it, and getting it into people's hands.
-
-**Current focus:** building products, sharpening my engineering fundamentals, and exploring better ways to create software.
-
+**SpoonBot AI**
+Tell it what's in your fridge, get dinner. Sold it, too.
 </td>
-<td width="42%" valign="top">
+<td width="33%" valign="top">
+<a href="https://mahmudnibir.github.io/Cognify/"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fmahmudnibir.github.io%2FCognify%2F?w=1200&h=700" width="100%" alt="Cognify" /></a>
 
-### At a glance
+**Cognify**
+Makes YouTube less of a time sink.
+</td>
+<td width="33%" valign="top">
+<a href="https://mahmudnibir.github.io/2048/"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fmahmudnibir.github.io%2F2048%2F?w=1200&h=700" width="100%" alt="2048" /></a>
 
-| | |
-|:--|:--|
-| **Based in** | Bangladesh |
-| **Field** | Computer Science & Engineering |
-| **Building** | Web products & tools |
-| **Interests** | Product engineering, automation, games |
-| **Approach** | Learn → Build → Iterate |
-
+**2048**
+Yes, the classic. I had to.
 </td>
 </tr>
 </table>
 
-## Selected work
+<br/>
 
-A few things I've built, explored, or shipped. Each project taught me something different.
+## Try them live
+
+Click any card. They're all real and running.
 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://www.codeverseacademy.com"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fwww.codeverseacademy.com?w=1200&h=700" width="100%" alt="Codeverse Academy" /></a>
 
-<a href="https://github.com/mahmudnibir/Cognify">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahmudnibir&repo=Cognify&theme=transparent&hide_border=true&title_color=B98255&text_color=C49A78&icon_color=B98255" width="100%" alt="Cognify repository card" />
-</a>
-
-**Cognify** · Browser extension
-
-A YouTube productivity toolkit with playback controls, timestamp bookmarks, screenshot notes, focus tools, and viewing controls.
-
+**Codeverse Academy**
+Built for a friend, now it has real users.
 </td>
 <td width="50%" valign="top">
+<a href="https://shobujshefa.vercel.app"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fshobujshefa.vercel.app?w=1200&h=700" width="100%" alt="Shobuj Shefa" /></a>
 
-<a href="https://github.com/mahmudnibir/SpoonAIRecipeMaker">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahmudnibir&repo=SpoonAIRecipeMaker&theme=transparent&hide_border=true&title_color=B98255&text_color=C49A78&icon_color=B98255" width="100%" alt="SpoonBot AI repository card" />
-</a>
-
-**SpoonBot AI** · AI-powered web app
-
-Generates personalized recipes from ingredients users already have, helping make cooking more flexible and reducing food waste.
-
+**Shobuj Shefa**
+A full website I made for a client.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://pairuphstu.vercel.app"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fpairuphstu.vercel.app?w=1200&h=700" width="100%" alt="Pair Up HSTU" /></a>
 
-<a href="https://github.com/mahmudnibir/HiddenMessage">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahmudnibir&repo=HiddenMessage&theme=transparent&hide_border=true&title_color=B98255&text_color=C49A78&icon_color=B98255" width="100%" alt="HiddenMessage repository card" />
-</a>
-
-**HiddenMessage** · Security experiment
-
-Explores image steganography by combining AES encryption with least-significant-bit image embedding.
-
+**Pair Up HSTU**
+A social app for students of my university.
 </td>
 <td width="50%" valign="top">
+<a href="https://emberfal.vercel.app"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Femberfal.vercel.app?w=1200&h=700" width="100%" alt="Emberfall" /></a>
 
-<a href="https://github.com/mahmudnibir/2048">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahmudnibir&repo=2048&theme=transparent&hide_border=true&title_color=B98255&text_color=C49A78&icon_color=B98255" width="100%" alt="2048 repository card" />
-</a>
+**Emberfall**
+A pixel art RPG that runs in your browser.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://jumpwithdino.vercel.app"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fjumpwithdino.vercel.app?w=1200&h=700" width="100%" alt="Jump With Dino" /></a>
 
-**2048** · Web game
+**Jump With Dino**
+The Chrome dino, but it jumps when you jump.
+</td>
+<td width="50%" valign="top">
+<a href="https://tutoranet.vercel.app"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Ftutoranet.vercel.app?w=1200&h=700" width="100%" alt="Tutoranet" /></a>
 
-A responsive implementation of the classic number-merging puzzle, with keyboard and touch controls.
+**Tutoranet**
+Take exams and practice questions online.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://inteworld.vercel.app"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Finteworld.vercel.app?w=1200&h=700" width="100%" alt="Interior World" /></a>
 
+**Interior World**
+A directory that brings interior design companies together in one place.
+</td>
+<td width="50%" valign="top">
+<a href="https://probable-mark-predictor.vercel.app"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fprobable-mark-predictor.vercel.app?w=1200&h=700" width="100%" alt="Probable Mark Predictor" /></a>
+
+**Probable Mark Predictor**
+Guess your exam score with negative marking.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://imgdiet.vercel.app"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fimgdiet.vercel.app?w=1200&h=700" width="100%" alt="ImageDiet" /></a>
+
+**ImageDiet**
+Shrinks 500 images at once, nothing uploaded. A weekend build.
+</td>
+<td width="50%" valign="top">
+<a href="https://timediffcal.vercel.app"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Ftimediffcal.vercel.app?w=1200&h=700" width="100%" alt="TimeDiff" /></a>
+
+**TimeDiff**
+A tiny date and time calculator. Another weekend build.
 </td>
 </tr>
 </table>
+
+<br/>
+
+## What I build with
 
 <div align="center">
-
-[**Explore all repositories →**](https://github.com/mahmudnibir?tab=repositories) &nbsp;·&nbsp; [**Visit my portfolio →**](https://nibirsportfolio.vercel.app/)
-
-</div>
-
-## The toolbox
-
-I choose tools based on the problem rather than trying to force every project into one stack.
-
-<details>
-<summary><strong>Languages & fundamentals</strong> · Python, C/C++, JavaScript, TypeScript, Java, Go, SQL</summary>
-<br/>
 
 ![Python](https://img.shields.io/badge/Python-493024?style=flat-square&logo=python&logoColor=E8CBA8)
-![C](https://img.shields.io/badge/C-493024?style=flat-square&logo=c&logoColor=E8CBA8)
-![C++](https://img.shields.io/badge/C%2B%2B-493024?style=flat-square&logo=cplusplus&logoColor=E8CBA8)
 ![JavaScript](https://img.shields.io/badge/JavaScript-493024?style=flat-square&logo=javascript&logoColor=E8CBA8)
 ![TypeScript](https://img.shields.io/badge/TypeScript-493024?style=flat-square&logo=typescript&logoColor=E8CBA8)
-![Java](https://img.shields.io/badge/Java-493024?style=flat-square&logo=openjdk&logoColor=E8CBA8)
-![Go](https://img.shields.io/badge/Go-493024?style=flat-square&logo=go&logoColor=E8CBA8)
-![SQL](https://img.shields.io/badge/SQL-493024?style=flat-square&logo=postgresql&logoColor=E8CBA8)
-
-</details>
-
-<details>
-<summary><strong>Web, frameworks & platforms</strong> · React, HTML, CSS, Django, Firebase, Vite</summary>
-<br/>
-
+![C++](https://img.shields.io/badge/C%2B%2B-493024?style=flat-square&logo=cplusplus&logoColor=E8CBA8)
 ![React](https://img.shields.io/badge/React-493024?style=flat-square&logo=react&logoColor=E8CBA8)
-![HTML5](https://img.shields.io/badge/HTML5-493024?style=flat-square&logo=html5&logoColor=E8CBA8)
-![CSS3](https://img.shields.io/badge/CSS3-493024?style=flat-square&logo=css3&logoColor=E8CBA8)
 ![Django](https://img.shields.io/badge/Django-493024?style=flat-square&logo=django&logoColor=E8CBA8)
 ![Firebase](https://img.shields.io/badge/Firebase-493024?style=flat-square&logo=firebase&logoColor=E8CBA8)
-![Vite](https://img.shields.io/badge/Vite-493024?style=flat-square&logo=vite&logoColor=E8CBA8)
-
-</details>
-
-<details>
-<summary><strong>Tools & workflow</strong> · Git, GitHub, Docker, VS Code, automation</summary>
-<br/>
-
-![Git](https://img.shields.io/badge/Git-493024?style=flat-square&logo=git&logoColor=E8CBA8)
-![GitHub](https://img.shields.io/badge/GitHub-493024?style=flat-square&logo=github&logoColor=E8CBA8)
 ![Docker](https://img.shields.io/badge/Docker-493024?style=flat-square&logo=docker&logoColor=E8CBA8)
-![VS Code](https://img.shields.io/badge/VS_Code-493024?style=flat-square&logo=visualstudiocode&logoColor=E8CBA8)
-
-</details>
-
-## GitHub, in motion
-
-<div align="center">
-
-<a href="https://github.com/mahmudnibir">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mahmudnibir&show_icons=true&hide_border=true&bg_color=00000000&title_color=B98255&text_color=C49A78&icon_color=B98255&rank_icon=github" alt="GitHub statistics" />
-</a>
-<a href="https://github.com/mahmudnibir">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahmudnibir&layout=compact&hide_border=true&bg_color=00000000&title_color=B98255&text_color=C49A78" alt="Most used languages" />
-</a>
-
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/mahmudnibir/mahmudnibir/output/github-contribution-grid-snake.svg" width="100%" alt="Animated contribution graph" />
+![Git](https://img.shields.io/badge/Git-493024?style=flat-square&logo=git&logoColor=E8CBA8)
 
 </div>
 
-## More from the workshop
-
-<details>
-<summary><strong>Open the project archive</strong> — smaller experiments, utilities, and prototypes</summary>
-
-| Project | What it does |
-|:--|:--|
-| [AutoCommitter](https://github.com/mahmudnibir/AutoCommitter) | A Node.js tool for automating Git commit workflows. |
-| [Ghost-Proxy](https://github.com/mahmudnibir/Ghost-Proxy) | Desktop automation experiment for managing browser profiles. |
-| [Scream-game](https://github.com/mahmudnibir/Scream-game) | A voice-controlled game where microphone input drives gameplay. |
-| [Forscape-Game](https://github.com/mahmudnibir/Forscape-Game) | A 2D platformer experiment built with Pygame. |
-| [Square-race-Game](https://github.com/mahmudnibir/Square-race-Game) | A Python racing game prototype. |
-| [YT-Playlist-Downloader](https://github.com/mahmudnibir/YT-Playlist-Downloader) | A playlist downloading and management utility. |
-
-</details>
-
----
+<br/>
 
 <div align="center">
 
 <img src="assets/chocolate-footer.svg" width="100%" alt="" />
 
-**Have an interesting idea? Let's build something.**
-
-[Portfolio](https://nibirsportfolio.vercel.app/) &nbsp;·&nbsp; [Email](mailto:nibirbbkr@gmail.com) &nbsp;·&nbsp; [GitHub](https://github.com/mahmudnibir)
-
-<sub>Designed in cocoa tones. Built one commit at a time.</sub>
+**Got a fun idea? Message me, let's build it.**
 
 </div>
