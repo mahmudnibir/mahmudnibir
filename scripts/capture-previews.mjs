@@ -15,6 +15,8 @@ const projects = [
   { name: "probable-mark-predictor", url: "https://probable-mark-predictor.vercel.app" },
   { name: "imagediet", url: "https://imgdiet.vercel.app" },
   { name: "timediff", url: "https://timediffcal.vercel.app" },
+  { name: "yahtzee", url: "https://mahmudnibir.github.io/Yahtzee/" },
+  { name: "convert-currency", url: "https://mahmudnibir.github.io/ConvertCurrency/" },
 ];
 
 const outputDir = path.join("assets", "previews");
