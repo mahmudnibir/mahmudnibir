@@ -2,6 +2,10 @@ name: Refresh project screenshots
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/refresh-project-previews.yml"
+      - "scripts/capture-previews.mjs"
   schedule:
     - cron: "23 5 1 * *"
 
