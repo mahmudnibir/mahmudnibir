@@ -84,28 +84,28 @@ A pixel art RPG that runs in your browser.
 **Jump With Dino**
 The Chrome dino, but it jumps when you jump.
 </td>
-
-<tr>
 <td width="50%" valign="top">
 <a href="https://inteworld.vercel.app"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Finteworld.vercel.app?w=1200&h=700" width="100%" alt="Interior World" /></a>
 
 **Interior World**
 A directory that brings interior design companies together in one place.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://probable-mark-predictor.vercel.app"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fprobable-mark-predictor.vercel.app?w=1200&h=700" width="100%" alt="Probable Mark Predictor" /></a>
 
 **Probable Mark Predictor**
 Guess your exam score with negative marking.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://imgdiet.vercel.app"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fimgdiet.vercel.app?w=1200&h=700" width="100%" alt="ImageDiet" /></a>
 
 **ImageDiet**
 Shrinks 500 images at once, nothing uploaded. A weekend build.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://timediffcal.vercel.app"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Ftimediffcal.vercel.app?w=1200&h=700" width="100%" alt="TimeDiff" /></a>
 
