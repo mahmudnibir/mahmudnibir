@@ -115,14 +115,18 @@ A tiny date and time calculator. Another weekend build.
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://mahmudnibir.github.io/Yahtzee/"><img src="assets/previews/yahtzee.png" width="100%" alt="Yahtzee game preview" /></a>
 
 **[Yahtzee](https://mahmudnibir.github.io/Yahtzee/)**
 
+A classic dice game of rolls, combinations, and high-score chasing.
 </td>
 <td width="50%" valign="top">
+<a href="https://mahmudnibir.github.io/ConvertCurrency/"><img src="assets/previews/convert-currency.png" width="100%" alt="Convert Currency app preview" /></a>
 
 **[Convert Currency](https://mahmudnibir.github.io/ConvertCurrency/)**
 
+A simple, focused tool for converting amounts between currencies.
 </td>
 </tr>
 </table>
