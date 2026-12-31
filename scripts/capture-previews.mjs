@@ -3,7 +3,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 
 const projects = [
-  { name: "spoonbot-ai", url: "https://spoonbotai.netlify.app" },
+  { name: "spoonbot-ai", url: "https://spoonai.netlify.app" },
   { name: "cognify", url: "https://mahmudnibir.github.io/Cognify/" },
   { name: "2048", url: "https://mahmudnibir.github.io/2048/" },
   { name: "codeverse-academy", url: "https://www.codeverseacademy.com" },
