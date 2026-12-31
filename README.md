@@ -28,13 +28,13 @@ I've also done freelance work for 20+ clients, mostly scraping and productivity 
 Tell it what's in your fridge, get dinner. Sold it, too.
 </td>
 <td width="33%" valign="top">
-<a href="https://mahmudnibir.github.io/Cognify/"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fmahmudnibir.github.io%2FCognify%2F?w=1200&h=700" width="100%" alt="Cognify" /></a>
+<a href="https://mahmudnibir.github.io/Cognify/"><img src="assets/previews/cognify.png" width="100%" alt="Cognify" /></a>
 
 **Cognify**
 Makes YouTube less of a time sink.
 </td>
 <td width="33%" valign="top">
-<a href="https://mahmudnibir.github.io/2048/"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fmahmudnibir.github.io%2F2048%2F?w=1200&h=700" width="100%" alt="2048" /></a>
+<a href="https://mahmudnibir.github.io/2048/"><img src="assets/previews/2048.png" width="100%" alt="2048" /></a>
 
 **2048**
 Yes, the classic. I had to.
@@ -51,13 +51,13 @@ Click any card. They're all real and running.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://www.codeverseacademy.com"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fwww.codeverseacademy.com?w=1200&h=700" width="100%" alt="Codeverse Academy" /></a>
+<a href="https://www.codeverseacademy.com"><img src="assets/previews/codeverse-academy.png" width="100%" alt="Codeverse Academy" /></a>
 
 **Codeverse Academy**
 Built for a friend, now it has real users.
 </td>
 <td width="50%" valign="top">
-<a href="https://shobujshefa.vercel.app"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fshobujshefa.vercel.app?w=1200&h=700" width="100%" alt="Shobuj Shefa" /></a>
+<a href="https://shobujshefa.vercel.app"><img src="assets/previews/shobuj-shefa.png" width="100%" alt="Shobuj Shefa" /></a>
 
 **Shobuj Shefa**
 A full website I made for a client.
@@ -65,13 +65,13 @@ A full website I made for a client.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://pairuphstu.vercel.app"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fpairuphstu.vercel.app?w=1200&h=700" width="100%" alt="Pair Up HSTU" /></a>
+<a href="https://pairuphstu.vercel.app"><img src="assets/previews/pair-up-hstu.png" width="100%" alt="Pair Up HSTU" /></a>
 
 **Pair Up HSTU**
 A social app for students of my university.
 </td>
 <td width="50%" valign="top">
-<a href="https://emberfal.vercel.app"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Femberfal.vercel.app?w=1200&h=700" width="100%" alt="Emberfall" /></a>
+<a href="https://emberfal.vercel.app"><img src="assets/previews/emberfall.png" width="100%" alt="Emberfall" /></a>
 
 **Emberfall**
 A pixel art RPG that runs in your browser.
@@ -79,13 +79,13 @@ A pixel art RPG that runs in your browser.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://jumpwithdino.vercel.app"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fjumpwithdino.vercel.app?w=1200&h=700" width="100%" alt="Jump With Dino" /></a>
+<a href="https://jumpwithdino.vercel.app"><img src="assets/previews/jump-with-dino.png" width="100%" alt="Jump With Dino" /></a>
 
 **Jump With Dino**
 The Chrome dino, but it jumps when you jump.
 </td>
 <td width="50%" valign="top">
-<a href="https://inteworld.vercel.app"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Finteworld.vercel.app?w=1200&h=700" width="100%" alt="Interior World" /></a>
+<a href="https://inteworld.vercel.app"><img src="assets/previews/interior-world.png" width="100%" alt="Interior World" /></a>
 
 **Interior World**
 A directory that brings interior design companies together in one place.
@@ -93,13 +93,13 @@ A directory that brings interior design companies together in one place.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://probable-mark-predictor.vercel.app"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fprobable-mark-predictor.vercel.app?w=1200&h=700" width="100%" alt="Probable Mark Predictor" /></a>
+<a href="https://probable-mark-predictor.vercel.app"><img src="assets/previews/probable-mark-predictor.png" width="100%" alt="Probable Mark Predictor" /></a>
 
 **Probable Mark Predictor**
 Guess your exam score with negative marking.
 </td>
 <td width="50%" valign="top">
-<a href="https://imgdiet.vercel.app"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fimgdiet.vercel.app?w=1200&h=700" width="100%" alt="ImageDiet" /></a>
+<a href="https://imgdiet.vercel.app"><img src="assets/previews/imagediet.png" width="100%" alt="ImageDiet" /></a>
 
 **ImageDiet**
 Shrinks 500 images at once, nothing uploaded. A weekend build.
@@ -107,7 +107,7 @@ Shrinks 500 images at once, nothing uploaded. A weekend build.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://timediffcal.vercel.app"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Ftimediffcal.vercel.app?w=1200&h=700" width="100%" alt="TimeDiff" /></a>
+<a href="https://timediffcal.vercel.app"><img src="assets/previews/timediff.png" width="100%" alt="TimeDiff" /></a>
 
 **TimeDiff**
 A tiny date and time calculator. Another weekend build.
