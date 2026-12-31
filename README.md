@@ -22,7 +22,7 @@ I've also done freelance work for 20+ clients, mostly scraping and productivity 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://spoonbotai.netlify.app"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fspoonbotai.netlify.app?w=1200&h=700" width="100%" alt="SpoonBot AI" /></a>
+<a href="https://spoonai.netlify.app"><img src="assets/previews/spoonbot-ai.png" width="100%" alt="SpoonBot AI" /></a>
 
 **SpoonBot AI**
 Tell it what's in your fridge, get dinner. Sold it, too.
