@@ -113,6 +113,18 @@ Shrinks 500 images at once, nothing uploaded. A weekend build.
 A tiny date and time calculator. Another weekend build.
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+**[Yahtzee](https://mahmudnibir.github.io/Yahtzee/)**
+
+</td>
+<td width="50%" valign="top">
+
+**[Convert Currency](https://mahmudnibir.github.io/ConvertCurrency/)**
+
+</td>
+</tr>
 </table>
 
 <br/>
